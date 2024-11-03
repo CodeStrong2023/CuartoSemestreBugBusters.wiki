@@ -1,15 +1,15 @@
 **Python**
-Clase 8: Proyecto nuevo Parte 2
-Clase 9: Proyecto nuevo Parte 3
-Clase 10: Python en Entorno Profesional -> Parte 5
-Clase 11: Python en Entorno Profesional -> Parte 6
+Clase 8: Proyecto nuevo Parte 2 <br/>
+Clase 9: Proyecto nuevo Parte 3 <br/>
+Clase 10: Python en Entorno Profesional -> Parte 5 <br/>
+Clase 11: Python en Entorno Profesional -> Parte 6 <br/>
 
 ***
 
 **JavaScript**
 Clase 8: Proyecto con stack pern por Daniel Guerrero -> Parte 4
 Clase 9: Proyecto con stack pern por Daniel Guerrero -> Parte 5
-Clase 10: Proyecto con stack pern por Daniel Guerrero -> Parte 6
+Clase 10: Proyecto con stack pern por Daniel Guerrero -> Parte 6 
 Clase 11: Proyecto con stack pern por Daniel Guerrero -> Parte 7
 
 ***
